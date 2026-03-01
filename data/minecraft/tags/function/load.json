@@ -1,0 +1,10 @@
+{
+  "values": [
+    "wand_relics:load/define_events",
+    "wand_relics:load/define_player_colors",
+    "wand_relics:load/define_chest_items",
+    "wand_relics:load/define_quizzes",
+    "wand_relics:load/define_constants",
+    "wand_relics:load/define_variables"
+  ]
+}

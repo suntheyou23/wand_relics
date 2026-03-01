@@ -1,0 +1,6 @@
+{
+  "values": [
+    "wand_relics:tick/control_timer",
+    "wand_relics:tick/monitor_events"
+  ]
+}
